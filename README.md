@@ -17,9 +17,9 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **AugmentCode Auggie CLI** | [`1.3.0-prerelease.202611271510`](https://github.com/augmentcode/auggie/releases/tag/v1.3.0-prerelease.202611271510) |
+| **AugmentCode Auggie CLI** | [`1.3.2-prerelease.202612250909`](https://github.com/augmentcode/auggie/releases/tag/v1.3.2-prerelease.202612250909) |
 
-> 🔄 Last updated: 2026-11-28T01:23:32Z · [Build #354](https://github.com/stefanbosak/auggie-cli/actions/runs/46092572619)
+> 🔄 Last updated: 2026-12-28T17:42:40Z · [Build #407](https://github.com/stefanbosak/auggie-cli/actions/runs/52349480289)
 <!-- VERSION_INFO_END -->
 
 ---
