@@ -45,8 +45,21 @@ run() {
   TOOL_ARGS=("")
   TOOL_VENDOR="augment"
 
+  # docker options and limits
+  GPU_OPTIONS='all,"capabilities=gpu"'
+  CPU_LIMIT="$(($(nproc) / 2))"
+  MEMORY_LIMIT="$(($(free -k | awk '/^Mem:/{print $NF}')/2))k"
+  PID_LIMIT=500
+
   # pull up-to-date image and start CLI tool
-  docker run --quiet --rm -it --pull=always --cpus=4 --memory=1G \
+  docker run --quiet --rm -it --pull=always \
+    --name="${TOOL}" \
+    --cpus="${CPU_LIMIT}" \
+    --memory="${MEMORY_LIMIT}" \
+    --memory-swap="${MEMORY_LIMIT}" \
+    --memory-reservation="256M" \
+    --gpus "${GPU_OPTIONS}" \
+    --pids-limit=${PID_LIMIT} \
     --group-add "${DOCKER_GID}" \
     --env-file "${HOME}/.${TOOL_VENDOR}/.env" \
     -v /var/run/docker.sock:/var/run/docker.sock \
