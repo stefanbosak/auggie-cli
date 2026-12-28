@@ -42,6 +42,7 @@ RUN apt-get update \
     jq \
     kmod \
     libatomic1 \
+    less \
     lsof \
     openssh-client \
     pigz \
