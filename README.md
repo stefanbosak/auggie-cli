@@ -19,7 +19,7 @@
 |-----------|---------|
 | **AugmentCode Auggie CLI** | [`1.3.2-prerelease.202612250909`](https://github.com/augmentcode/auggie/releases/tag/v1.3.2-prerelease.202612250909) |
 
-> 🔄 Last updated: 2026-12-28T17:42:40Z · [Build #407](https://github.com/stefanbosak/auggie-cli/actions/runs/52349480289)
+> 🔄 Last updated: 2026-12-29T23:23:10Z · [Build #408](https://github.com/stefanbosak/auggie-cli/actions/runs/52635550762)
 <!-- VERSION_INFO_END -->
 
 ---
