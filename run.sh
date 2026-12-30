@@ -56,7 +56,7 @@ run() {
   fi
 
   # pull up-to-date image and start CLI tool
-  docker run --quiet --rm -it --pull=always \
+  docker run --init --quiet --rm -it --pull=always \
     --name="${TOOL}" \
     --cpus="${CPU_LIMIT}" \
     --memory="${MEMORY_LIMIT}" \
